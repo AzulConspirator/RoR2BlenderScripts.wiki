@@ -12,7 +12,7 @@ use to Compile your skin as a mod for the game.
 ## Understanding The Process
 
 > [!note] 
-> ###### anything mentioned here is on the basis of it working straight out of the box. Unity is a very very flexible engine, technically anything can be done if you know what to do.
+> <sub> anything mentioned here is on the basis of it working straight out of the box. Unity is a very very flexible engine, technically anything can be done if you know what to do.
 
 Risk of rain 2 skin creation works by replicating the vanilla skins,utilizing **Skin Definition (SkinDef)** to determine what is shown on the survivor.
 

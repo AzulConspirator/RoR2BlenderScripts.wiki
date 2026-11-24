@@ -6,7 +6,7 @@
 Extract the nessesary files to be in the skin making process. Armature for the Bone Data & Model and textures for reference.
 
 ---
-###### This part heavily references [RuneFox237's wiki](https://github.com/RuneFox237/RoR2SotVBlenderScripts/wiki/Ripping-Characters-for-skins-from-RoR2-Post-SotV), which is now outdated. Everything is almost the same, except for the file name you import into Asset Studio GUI.
+<sub> This part heavily references [RuneFox237's wiki](https://github.com/RuneFox237/RoR2SotVBlenderScripts/wiki/Ripping-Characters-for-skins-from-RoR2-Post-SotV), which is now outdated. Everything is almost the same, except for the file name you import into Asset Studio GUI. </sub>
 
 we need to start by extracting the armature of the character we want to give a skin to. In this case, it's Bandit.
 
@@ -33,10 +33,10 @@ From here, we need to find the bundle that has Bandit in it.
 > survivor usually come two bundles but can vary and possibly bundled with other content. As long as you can get the .fbx into Blender, it doesn't matter where it comes from.<br>  
 
 > [!tip]
-> ##### KC's Note
-> ###### you could totally just import the whole 'Risk of Rain 2_Data' Folder which allows you to load in absolutely everything. Obviously not recommended move as it is known to crash the software on lower end PCs.  
+> **KC's Note** <br>
+> <sub> you could totally just import the whole 'Risk of Rain 2_Data' Folder which allows you to load in absolutely everything. Obviously not recommended move as it is known to crash the software on lower end PCs.</sub>
 
-For Bandit, we're looking for ror2-base-bandit2\_static\_assets\_all\_….
+For Bandit, we're looking for ```ror2-base-bandit2_static_assets_all_…```.
 
 ![][image3]
 
@@ -51,9 +51,9 @@ When you find it, check it off.
 ![][image5]
 
 > [!tip] 
-> ##### KC's Note
-> ###### There is alway a chance you got the wrong mdl (Mando has A LOT scattered). if you got it wrong just expect mismatch armature later. <br>   
-> ###### suggest just proceed with what you got as you cant tell at this stage of the process. the wrong armature will still be of use as it still uses the same bone name so fixing it just a matter replacing the wrong armature with the right one rather that outright redo-ing this step.
+> **KC's Note** <br>
+> <sub> There is alway a chance you got the wrong mdl (Mando has A LOT scattered). if you got it wrong just expect mismatch armature later.</sub> <br>   
+> <sub> suggest just proceed with what you got as you cant tell at this stage of the process. the wrong armature will still be of use as it still uses the same bone name so fixing it just a matter replacing the wrong armature with the right one rather that outright redo-ing this step.</sub>
 
 
 Click the Model tab and click "Export selected objects (split)".
