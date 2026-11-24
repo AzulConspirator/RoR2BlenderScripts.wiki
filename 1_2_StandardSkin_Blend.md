@@ -1,8 +1,12 @@
+# Making a Skin (Standard Implementation)
 ## Step 2 \- Setting up FBXs for Blender
+---
+Get your model to use the right armature so it has the right bone data and then align rest of the misc. data to line up with RoR2's skin.
 
+---
 ### Importing the FBX
 
- Now that we have our FBX, Head to Blender. Go to ``` File > Import > FBX.```
+ Now that we have our FBX, Head to Blender. Go to ```File > Import > FBX.```
 
 ![][image11]
 
@@ -10,17 +14,17 @@ Go to wherever you saved your FBX file from Asset Studio GUI and import it. You'
 
 ![][image12]
 
-From here, we're going to need to use a premade Blender Script to make the model actually usable. They can be found [**HERE**](https://github.com/RuneFox237/RoR2SotVBlenderScripts/tree/main/RoR2_SotV%20Blender%20Scripts) 
+From here, we need to use fix the imported armature to right number and order of bones. the community thankfully has written [**Blender fix Script**](https://github.com/mwoiii/RoR2BlenderScripts) to make the model usable.
 
-Go to the folder with your version of Blender and find the script for the character you're using.
+in the Github Repo, Go to the folder with your version of Blender and find the script for the character you're using.
 
 ![][image13]
 
-Click the two squares in the top right corner to copy the code.
+Click the two squares (Copy Raw File) in the top right corner to copy the code.
 
 ![][image14]
 
-Back in Blender, go to the Scripting tab and press New. Paste your code and press the play button.
+Back in Blender, go to the Scripting tab and press _**New**_. Paste your code and press the play button (Run Script).
 
 ![][image15]
 
@@ -32,11 +36,9 @@ If you only see the armature then you don't have the right file. You'll have to 
 
 ### Parenting and Weight Painting your Skin
 
-From here, you can either import or start modelling your skin. For the purposes of this tutorial, I will be reusing Angel Bandit from one of my skinpacks.
+From here, you can either import or start modelling your skin. 
 
-![][image17]
-
-When creating your skin, refer to the Blender Scripts website from earlier and go into the SotVSurvivorRenderIndexes.txt file. Every character has a limit for how many meshes they can have at a time. **Your final model should have equal to or less than the amount of meshes available to the character you are modding.**
+When creating your skin, refer to the Blender Scripts Github repo from earlier and check [SurvivorRenderIndexes.md](https://github.com/mwoiii/RoR2BlenderScripts/blob/main/RoR2%20Blender%20Scripts/SurvivorRenderIndexes.md). Every character has a limit for how many meshes they can have at a time. **Your final model should have equal to or less than the amount of meshes available to the character you are modding.**
 
 For example, Bandit has 8 meshes. 5 for his body, and 1 for each of his weapons. Commando has 3\. 1 for his body and 2 for each gun. SkinnedMeshRenderer are models that can deform(have animations), and MeshRenderer are models that cannot deform(usually weapons).
 
@@ -44,9 +46,17 @@ For example, Bandit has 8 meshes. 5 for his body, and 1 for each of his weapons.
 
 You'll most likely want to follow the way that the survivor has formatted their meshes, i.e. keeping a mesh that is just Bandit's arms as arms for your skin, but it won't break anything important if you decide to use the mesh for something different. You can't swap SkinnedMeshRenderer meshes and MeshRenderer meshes, though.
 
+<details>
+<summary>ds</summary>
+For the purposes of this tutorial, I will be reusing Angel Bandit from one of my skinpacks.
+
+![][image17]
+
 The next step is to either weight paint your model from scratch, or transfer the weights of the original model to your own skin. The closer your model's mesh is to the original, the more accurate the weight painting will be and (hopefully) cause less weirdness with the deformation.
 
-Select your model and move to the Object Data Properties tab. If there are vertex groups, delete them.![][image19] 
+Select your model and move to the Object Data Properties tab. If there are vertex groups, delete them.
+
+![][image19] 
 
 Select the mesh that you want to use the weights from, THEN the mesh you want to transfer the weights to. With default Blender colours, your mesh should be golden.
 
@@ -67,6 +77,7 @@ Select your mesh(es), then your armature. Press Ctrl+P and select Armature Defor
 ![][image23]
 
 Your mesh should now move with the armature in Pose Mode. If it looks weird, the weight painting might need some TLC. As long as everything's moving as it should, it will be fine for the game. It's okay if weapons don't move.
+</details>
 
 ### Weapon Hell
 

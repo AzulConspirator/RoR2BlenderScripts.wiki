@@ -1,7 +1,12 @@
 # Making a Skin (Standard Implementation)
+
 ## Step 1 \- Ripping Models and Textures
 
-<small style="background-color:black"> This part heavily references [RuneFox237's wiki](https://github.com/RuneFox237/RoR2SotVBlenderScripts/wiki/Ripping-Characters-for-skins-from-RoR2-Post-SotV), which is now outdated. Everything is almost the same, except for the file name you import into Asset Studio GUI.</small>
+---
+Extract the nessesary files to be in the skin making process. Armature for the Bone Data & Model and textures for reference.
+
+---
+###### This part heavily references [RuneFox237's wiki](https://github.com/RuneFox237/RoR2SotVBlenderScripts/wiki/Ripping-Characters-for-skins-from-RoR2-Post-SotV), which is now outdated. Everything is almost the same, except for the file name you import into Asset Studio GUI.
 
 we need to start by extracting the armature of the character we want to give a skin to. In this case, it's Bandit.
 
@@ -17,20 +22,19 @@ It will open a file explorer. Navigate to wherever you store Risk of Rain 2 on S
 
 From here, we need to find the bundle that has Bandit in it.
 
-<div style="border: 2px solid #ccc; padding: 16px; border-radius: 8px;background-color:black;">
-Every bundle that is relevant to skinmaking is sorted like this:
+> [!note]
+> Every bundle that is relevant to skinmaking is sorted like this: <br>   
+> ```ror2-[dlc]-[model name]_static_[etc…]```<br>   
+> **[dlc]** - Which DLC the model is from. Has "base" if from the normal game. For example, Commando has "base", and Operator has "dlc3".<br>   
+> **[model name]**- The internal name of the character (Commando, Mage, Bandit2, Toolbot, etc.). The internal names can be found [here](mwoii's Link).<br>   
+> **[etc…]**- everything after the first three parts above won't matter as long as you find what you need.<br>
 
-```ror2-[dlc]-[model name]_static_[etc…]```
+> [!tip]
+> survivor usually come two bundles but can vary and possibly bundled with other content. As long as you can get the .fbx into Blender, it doesn't matter where it comes from.<br>  
 
-**[dlc]** - Which DLC the model is from. Has "base" if from the normal game. For example, Commando has "base", and Operator has "dlc3".
-
-**[model name]**- The internal name of the character. Some are straightforward like "commando" for Commando, but Artificer is called "mage". The internal names can be found in the Blender Scripts and Indexes, which will talk about later.
-
-survivor usually come two bundles but can vary and possibly bundled with other content. As long as you can get the .fbx into Blender, it doesn't matter where it comes from.
-
-**[etc…]**- everything after the first three parts above won't matter as long as you find what you need.
-
-</div>
+> [!tip]
+> ##### KC's Note
+> ###### you could totally just import the whole 'Risk of Rain 2_Data' Folder which allows you to load in absolutely everything. Obviously not recommended move as it is known to crash the software on lower end PCs.  
 
 For Bandit, we're looking for ror2-base-bandit2\_static\_assets\_all\_….
 
@@ -40,16 +44,17 @@ Then Open the file and go to the Export Options in the Options tab. Check that "
 
 ![][image4]
 
-In the Scene Hierarchy tab, open the CAB dropdown and look for your character's model (It should be prefixed by mdl). What you're looking for is a dropdown that contains the armature of the character and their mesh.
+In the Scene Hierarchy tab, open the ``CAB-..`` dropdown and look for your character's model (It should be prefixed by mdl). What you're looking for is a dropdown that contains the armature of the character and their mesh.
 
 When you find it, check it off.
 
 ![][image5]
 
-```md
-# KC's Note
-There is alway a chance you got the wrong mdl (Mando has A LOT scattered). suggest just proceed with what you got.
-```
+> [!tip] 
+> ##### KC's Note
+> ###### There is alway a chance you got the wrong mdl (Mando has A LOT scattered). if you got it wrong just expect mismatch armature later. <br>   
+> ###### suggest just proceed with what you got as you cant tell at this stage of the process. the wrong armature will still be of use as it still uses the same bone name so fixing it just a matter replacing the wrong armature with the right one rather that outright redo-ing this step.
+
 
 Click the Model tab and click "Export selected objects (split)".
 
