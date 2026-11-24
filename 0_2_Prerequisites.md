@@ -3,15 +3,15 @@
 [**Asset Studio GUI**](https://github.com/Perfare/AssetStudio)   
 use to rip and decompile assets from the unity game. specifically cracking open Assetbundles.
 
-**Blender** (perferably version 5.x)   
+[**Blender**](https://www.blender.org/download/) (perferably version 5.x or above)   
 use to model and rig your skins.
 
-**Unity 2021.3.33f1**   
+[**Unity 2021.3.33f1**](https://docs.unity.com/en-us/hub)   
 use to Compile your skin as a mod for the game.
 
 ## Understanding the basic process
 
-<small style="background-color:black;">anything ive mentioned here is on the basis of it working straight out of the box. Unity is a very very flexible engine, technically anything can be done if you know what to do.</small>
+<div style="background-color:black;">anything ive mentioned here is on the basis of it working straight out of the box. Unity is a very very flexible engine, technically anything can be done if you know what to do.</div>
 
 Risk of rain 2 skin creation works by replicating the vanilla function of adding skins, adding **Skin Definition (SkinDef)** to the available skins to the survivor.
 
